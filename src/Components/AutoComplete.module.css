@@ -1,0 +1,67 @@
+.container {
+  position: relative;
+  margin: 50px;
+}
+
+.input {
+  color: black;
+  padding-left: 5px;
+  border: 1px solid red;
+  border-radius: 5px;
+  font-size: 20px;
+  height: 60px;
+  line-height: 60px;
+  width: 300px;
+  opacity: 0.6;
+  z-index: 100;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.suggestion {
+  width: 300px;
+  position: absolute;
+  padding-left: 5px;
+  left: 0;
+  border: 1px solid red;
+  border-radius: 5px;
+  font-size: 20px;
+  height: 60px;
+  line-height: 60px;
+  color: #4c4c4cb6;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.suggestion:focus {
+  outline: none;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: first baseline;
+  position: relative;
+  width: 300px;
+  height: 200px;
+  overflow-y: scroll;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  background: transparent;
+}
+
+.list p {
+  border: none;
+  background-color: inherit;
+  cursor: pointer;
+}
+
+.list p:hover {
+  transform: scale(1.1);
+  color: red;
+}
